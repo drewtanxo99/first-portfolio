@@ -1,0 +1,32 @@
+
+
+[
+  {
+    "name": "Travel Co",
+    "image": "/trekkingg.png",
+    "description": "Travel Co. Plan your dream trekk.",
+    "externalLink": "https://travel-co1.netlify.app/",
+    "tools": ["React", "TailwindCSS"]
+  },
+  {
+    "name": "Saundarya Beauty Parlour",
+    "image": "/beautyparlour.png",
+    "description": "A beauty parlour lies in Taplejung, Nepal. A group Project.",
+    "externalLink": "https://www.saundaryabeauty.com",
+    "tools": ["WordPress","Figma"]
+  },
+  {
+    "name": "Evergreen Organics",
+    "image": "/evergreen.png",
+    "description": "Evergreen Organics was started on a mission to bridge the gap between high-altitude farms and health-conscious urban homes.",
+    "tools": ["React", "TailwindCSS","Figma"],
+    "externalLink":"https://evergreen-organics.netlify.app/"
+  },
+  {
+    "name": "Yuma",
+    "description": "The Yuma is a platform designed to help the Limbu community connect globally, share cultural traditions, and build personal and professional networks.",
+    "image": "/yuma.png",
+    "tools": ["WordPress"],
+    "externalLink" :"https://yuma.gt.tc/"
+  }
+]

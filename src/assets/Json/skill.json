@@ -1,0 +1,51 @@
+ [
+  {
+    "image": "/html.png",
+    "title": "HTML",
+    "description": "Semantic markup, accessibility, SEO optimization",
+    "category": "Frontend",
+    "proficiency": 90
+  },
+  {
+    "image": "/css.png",
+    "title": "CSS",
+    "description": "Modern CSS, animations, responsive design, Flexbox & Grid",
+    "category": "Frontend",
+    "proficiency": 90
+  },
+  {
+    "image": "/tailwind.png",
+    "title": "Tailwind CSS",
+    "description": "Utility-first CSS, responsive design, custom configurations",
+    "category": "Framework",
+    "proficiency": 90
+  },
+  {
+    "image": "/js.png",
+    "title": "JavaScript",
+    "description": "ES6+, async/await, DOM manipulation, modern JS features",
+    "category": "Frontend",
+    "proficiency": 80
+  },
+  {
+    "image": "/react.png",
+    "title": "React",
+    "description": "Hooks, Context API, state management, component architecture",
+    "category": "Framework",
+    "proficiency": 80
+  },
+  {
+    "image": "/figma.png",
+    "title": "Figma",
+    "description": "UI/UX design, prototyping, design systems, collaboration",
+    "category": "Design",
+    "proficiency": 90
+  },
+  {
+    "image": "/wordpress.png",
+    "title": "Wordpress",
+    "description": "Theme development, plugins, custom post types, Gutenberg",
+    "category": "CMS",
+    "proficiency": 90
+  }
+]
